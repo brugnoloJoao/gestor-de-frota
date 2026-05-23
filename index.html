@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-width=1.0">
+    <title>Gestor de Frota - Concessionária Digital</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gestor de Frota Industrial</h1>
+
+        <div class="panel">
+            <h2>Linha de Montagem</h2>
+
+            <div class="input-group">
+                <label for="marca">Marca:</label>
+                <input type="text" id="marca" placeholder="Ex: Toyota">
+            </div>
+
+            <p class="preview-text">Preview da Marca: <span id="preview"></span></p>
+
+            <div class="input-group">
+                <label for="modelo">Modelo:</label>
+                <input type="text" id="modelo" placeholder="Ex: Supra">
+            </div>
+
+            <div class="input-group">
+                <label for="ano">Ano:</label>
+                <input type="number" id="ano" placeholder="Ex: 2020">
+            </div>
+
+            <button id="btn-fabricar" onclick=fabricarCarro()>Fabricar Carro</button>
+        </div>
+
+        <div class="panel">
+            <h2>Pátio de Carros</h2>
+            <div id="patio"></div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
